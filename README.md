@@ -37,11 +37,11 @@ Both registries carry identical images and tags.
 <!-- last-build:start -->
 | | |
 | :---- | :---- |
-| Last build | 28.11.2026 14:23 UTC |
+| Last build | 30.11.2026 17:08 UTC |
 | PmWiki version | 2.7.11 |
 | Image | `lukystreik/volx-rz-pmwiki:2.7.11` |
 | PmWiki tarball SHA-256 | `9d17066df7e68b876f984ff745161a537d32f99b6987bfe03a69420c6d7045ec` |
-| Workflow run | [Run](https://github.com/lukystreik/volx-rz-pmwiki/actions/runs/46153667667) |
+| Workflow run | [Run](https://github.com/lukystreik/volx-rz-pmwiki/actions/runs/46467809510) |
 <!-- last-build:end -->
 
 Security details (base OS, PHP, nginx, scan results): see [SECURITY.md](https://github.com/lukystreik/volx-rz-pmwiki/blob/main/SECURITY.md).

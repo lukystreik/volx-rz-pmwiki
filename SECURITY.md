@@ -22,7 +22,7 @@ The block below is updated automatically by the GitHub Action after every succes
 | Base operating system | Ubuntu 26.04 LTS |
 | PHP | 8.5.4 |
 | nginx | 1.28.3 |
-| Last build / scan | 28.11.2026 14:23 UTC |
+| Last build / scan | 30.11.2026 17:08 UTC |
 | Trivy findings (with available fix) | CRITICAL: 0 · HIGH: 0 · MEDIUM: 1 · LOW: 0 |
 <!-- security-status:end -->
 
