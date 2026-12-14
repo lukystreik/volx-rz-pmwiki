@@ -22,8 +22,8 @@ The block below is updated automatically by the GitHub Action after every succes
 | Base operating system | Ubuntu 26.04 LTS |
 | PHP | 8.5.4 |
 | nginx | 1.28.3 |
-| Last build / scan | 07.12.2026 17:15 UTC |
-| Trivy findings (with available fix) | CRITICAL: 0 · HIGH: 0 · MEDIUM: 1 · LOW: 0 |
+| Last build / scan | 14.12.2026 22:53 UTC |
+| Trivy findings (with available fix) | CRITICAL: 0 · HIGH: 3 · MEDIUM: 35 · LOW: 0 |
 <!-- security-status:end -->
 
 ## How current does the image stay?
