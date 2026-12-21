@@ -11,8 +11,8 @@ PmWiki release and every week for operating-system security patches.
 ## Security news
 
 <!-- news:start -->
-* ✅ **CVE-2026-109618** – PHP: out-of-memory handling can lead to remote code execution. **Addressed** in this image (`php8.5-cli 8.5.4-0ubuntu1.6`).
-* ✅ **CVE-2026-109619** – PHP: stale request-memory state can lead to remote code execution. **Addressed** in this image (`php8.5-cli 8.5.4-0ubuntu1.6`).
+* ✅ **CVE-2026-109618** – PHP: out-of-memory handling can lead to remote code execution. **Addressed** in this image (`php8.5-cli 8.5.4-0ubuntu1.8`).
+* ✅ **CVE-2026-109619** – PHP: stale request-memory state can lead to remote code execution. **Addressed** in this image (`php8.5-cli 8.5.4-0ubuntu1.8`).
 <!-- news:end -->
 
 ## Container registries
@@ -37,11 +37,11 @@ Both registries carry identical images and tags.
 <!-- last-build:start -->
 | | |
 | :---- | :---- |
-| Last build | 14.12.2026 22:53 UTC |
-| PmWiki version | 2.7.11 |
-| Image | `lukystreik/volx-rz-pmwiki:2.7.11` |
-| PmWiki tarball SHA-256 | `9d17066df7e68b876f984ff745161a537d32f99b6987bfe03a69420c6d7045ec` |
-| Workflow run | [Run](https://github.com/lukystreik/volx-rz-pmwiki/actions/runs/49411735296) |
+| Last build | 21.12.2026 13:13 UTC |
+| PmWiki version | 2.7.12 |
+| Image | `lukystreik/volx-rz-pmwiki:2.7.12` |
+| PmWiki tarball SHA-256 | `6bb6d41ce487ed685ef6d7bd613a0b2b4ba20cc1065765e58f404bb510cb109b` |
+| Workflow run | [Run](https://github.com/lukystreik/volx-rz-pmwiki/actions/runs/50806237479) |
 <!-- last-build:end -->
 
 Security details (base OS, PHP, nginx, scan results): see [SECURITY.md](https://github.com/lukystreik/volx-rz-pmwiki/blob/main/SECURITY.md).
@@ -141,6 +141,7 @@ convmv -f iso-8859-15 -t utf-8 --notest *
 
 | Version | Date |
 | :---- | :-------- |
+| 2.7.12 | 21.12.2026 |
 | 2.7.11 | 28.11.2026 |
 | 2.7.10 | 27.11.2026 |
 | 2.7.9 | 25.11.2026 |
