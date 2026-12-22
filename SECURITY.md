@@ -3,8 +3,8 @@
 ## Security news
 
 <!-- news:start -->
-* ✅ **CVE-2026-109618** – PHP: out-of-memory handling can lead to remote code execution. **Addressed** in this image (`php8.5-cli 8.5.4-0ubuntu1.8`).
-* ✅ **CVE-2026-109619** – PHP: stale request-memory state can lead to remote code execution. **Addressed** in this image (`php8.5-cli 8.5.4-0ubuntu1.8`).
+* ✅ **CVE-2026-109618** – PHP: out-of-memory handling can lead to remote code execution. **Addressed** in this image (`php8.5-cli 8.5.4-0ubuntu1.9`).
+* ✅ **CVE-2026-109619** – PHP: stale request-memory state can lead to remote code execution. **Addressed** in this image (`php8.5-cli 8.5.4-0ubuntu1.9`).
 <!-- news:end -->
 
 ## Supported versions
@@ -18,11 +18,11 @@ The block below is updated automatically by the GitHub Action after every succes
 <!-- security-status:start -->
 | | |
 | :---- | :---- |
-| Supported PmWiki version | **2.7.12** (Tags `latest`, `2.7.12`) |
+| Supported PmWiki version | **2.7.13** (Tags `latest`, `2.7.13`) |
 | Base operating system | Ubuntu 26.04 LTS |
 | PHP | 8.5.4 |
 | nginx | 1.28.3 |
-| Last build / scan | 21.12.2026 13:13 UTC |
+| Last build / scan | 22.12.2026 12:56 UTC |
 | Trivy findings (with available fix) | CRITICAL: 0 · HIGH: 5 · MEDIUM: 2 · LOW: 0 |
 <!-- security-status:end -->
 
